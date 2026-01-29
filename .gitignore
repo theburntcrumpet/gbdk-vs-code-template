@@ -1,0 +1,5 @@
+obj/
+compile.bat
+compile_commands.json
+.cache/
+.clangd
